@@ -1,0 +1,7 @@
+Delivery Policy
+
+1. Standard delivery takes 3 to 5 business days after shipping.
+2. Delivery time may vary based on location and courier service.
+3. Delays may occur due to weather conditions or high order volume.
+4. Customers receive delivery updates through notifications.
+5. If delivery fails, a reattempt will be made.

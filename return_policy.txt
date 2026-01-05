@@ -1,0 +1,8 @@
+Return Policy
+
+1. Products can be returned within 7 days of delivery.
+2. The product must be unused and in original packaging.
+3. Certain items such as personal care products are non-returnable.
+4. After a return request is placed, the item is picked up for inspection.
+5. Return status may change from REQUESTED → PICKED → PROCESSING → REFUNDED.
+6. Returns may be delayed during high demand periods or holidays.

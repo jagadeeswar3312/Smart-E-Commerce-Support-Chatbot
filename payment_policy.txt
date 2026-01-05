@@ -1,0 +1,7 @@
+Payment Policy
+
+1. Payments can be made using cards, UPI, or net banking.
+2. Payment failures may occur due to network or bank issues.
+3. Successful payments are confirmed immediately.
+4. Refunds are always processed to the original payment method.
+5. Cash-on-delivery refunds take longer compared to prepaid orders.

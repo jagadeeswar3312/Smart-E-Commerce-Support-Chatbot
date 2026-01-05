@@ -1,0 +1,8 @@
+Order Policy
+
+1. Orders are processed within 24 to 48 hours after placement.
+2. Order status can be pending, shipped, delivered, or cancelled.
+3. Pending orders indicate the order is under processing.
+4. Shipped orders have left the warehouse.
+5. Delivered orders are successfully received by the customer.
+6. Orders cannot be modified once they are shipped.
